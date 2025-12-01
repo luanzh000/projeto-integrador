@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<button id="dark-toggle" style="position: fixed; right: 20px; bottom: 20px; padding: 10px;">
+    Modo Escuro
+</button>
+
+<script>
+document.getElementById("dark-toggle").addEventListener("click", function () {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        this.textContent = "Modo Claro";
+    } else {
+        this.textContent = "Modo Escuro";
+    }
+});
+</script>
+
+
+<body>
+    <nav>
+        <div>
+            <h1>Ciencias e Tecnologia</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="nos.html">Sobre nos</a></li>
+                <li><a href="contato.html">contato</a></li>
+                <li><a href="ingles.html">Traduzir</a></li>
+
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero">
+            <h1>Explorar o futuro da inovacao</h1>
+            <h2>
+                Uma plataforma educacional dedicada as descobertas em ciencias, tecnologia e inovacao. Conheca as tendencias que estao tranformando o mundo
+            </h2>
+
+            <button><a href="https://coletivo.tech/category/innovationbydell/?gad_source=5&gad_campaignid=23242747860&gclid=EAIaIQobChMI-OXbvZD5kAMVTFpIAB14FBOXEAAYAiAAEgK9L_D_BwE">explorar noticias</a></button>
+        </section>
+
+        <section id="noticias">
+                <h1>Últimas noticias</h1>
+                <h2>
+                    Fique atualizado com os desenvolvimentos mais recentes em
+                    ciência e tecnologia
+                </h2>
+
+                <div id="container">
+                    <div class="card">
+                        <div id="card_data">
+                            <span>28 nov. 2025</span>
+                        </div>
+
+                        <h1>TotalEnergies amplia Produtividade com IA generativa</h1>
+
+                        <span>
+                            A TotalEnergies deu um salto em eficiência e inovação ao implantar 30 mil licenças do Microsoft 365 Copilot
+                        </span>
+
+                        <button><a href="https://coletivo.tech/totalenergies-microsoft-ia-generativa-copilot/">Ler mais...</a></button>
+                    </div>
+                    <div class="card">
+                        <div id="card_data">
+                            <span>28 nov. 2025</span>
+                        </div>
+
+                        <h1>Setor de alimentos e bebidas avança na adoção de inteligência artificial.</h1>
+
+                        <span>
+                          A indústria de alimentos e bebidas vem adotando uso de inteligência artificial em suas operações.
+                        </span>
+
+                        <button><a href="https://coletivo.tech/industria-alimentos-bebidas-adocao-ia/">Ler mais...</a></button>
+                    </div>
+                    <div class="card">
+                        <div id="card_data">
+                            <span>27 nov. 2025</span>
+                        </div>
+
+                        <h1>IA acelera consumo energetico global em data centers,</h1>
+
+                        <span>
+                            aumento expressivo do consumo energético de data centers. Estimativas internacionais apontam que o uso de eletricidade.
+                        </span>
+
+                        <button><a href="https://coletivo.tech/data-center-ia-consumo-energetico/">Ler mais...</a></button>
+                    </div>
+                    <div class="card">
+                        <div id="card_data">
+                            <span>24 nov. 2025</span>
+                        </div>
+
+                        <h1>IA como aliada da sustentabilidade energética</h1>
+
+                        <span>
+                            Pesquisa revela que, além de consumir energia, a IA pode otimizar o uso de redes, transporte e edifícios — contribuindo para metas ambientais.
+                        </span>
+
+                        <button><a href="https://news.mit.edu/2025/how-ai-can-help-achieve-clean-energy-future-1124?utm_source=chatgpt.com">Ler mais...</a></button>
+                    </div>
+                    <div class="card">
+                        <div id="card_data">
+                            <span>22 nov. 2025</span>
+                        </div>
+
+                        <h1>Preocupação com a expansão dos centros de dados na América Latina</h1>
+
+                        <span>
+                            Reportagem aponta que investimentos e incentivos para data centers no continente ocorrem mesmo diante de alertas sobre consumo excessivo de água e energia.
+                        </span>
+
+                        <button><a href="https://apublica.org/2025/09/data-centers-se-escondem-por-tras-de-segredo-industrial-e-acordos-de-confidencialidade/?utm_source=chatgpt.com">Ler mais...</a></button>
+                    </div>
+                    <div class="card">
+                        <div id="card_data">
+                            <span>20 nov. 2025</span>
+                        </div>
+
+                        <h1>Cresce o debate sobre ética, energia e IA corporativa</h1>
+
+                        <span>
+                           Com a adoção massiva de IA, especialistas pedem regulação, eficiência energética e adoção de energias limpas — alertando para impacto social e ambiental.
+                        </span>
+
+                        <button><a href="https://www.deloitte.com/br/pt/about/press-room/tmt-predictions-2025.html?utm_source=chatgpt.com">Ler mais...</a></button>
+                    </div>  
+                </div>
+            </section>
+            
+
+
+
+
+        </section>
+
+        
+    </main>
+    
+    <footer>
+        
+    </footer>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="nos.css">
+</head>
+
+<button id="dark-toggle" style="position: fixed; right: 20px; bottom: 20px; padding: 10px;">
+    Modo Escuro
+</button>
+
+<script>
+document.getElementById("dark-toggle").addEventListener("click", function () {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        this.textContent = "Clear Mode";
+    } else {
+        this.textContent = "Dark Mode";
+    }
+});
+</script>
+
+
+
+<body>
+    <nav>
+        <div>
+            <h1>Science and Technology</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="nos.html">About us</a></li>
+                <li><a href="contato.html">Contact</a></li>
+                <li><a href="nos.html">Translate</a></li>
+
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section-cards">
+    <div class="card-perfil">
+        <img src="5218f053-a300-49ad-8443-a7eec7ce70f9.jpg" alt="Foto 1">
+        <h3>Luan Leonel</h3>
+        <p>I am Luan, I am very good at fixing things and helping people..</p>
+    </div>
+
+    <div class="card-perfil">
+        <img src="231eccfc-e733-4a54-9a5c-31ae5c2fecf5.jpg" alt="Foto 2">
+        <h3>Otavio Geski</h3>
+        <p>I am Otávio, I am a very good gamer and always focused.</p>
+    </div>
+
+    <div class="card-perfil">
+        <img src="219eaea67aafa864db091919ce3f5d82.jpg" alt="Foto 3">
+        <h3>Jayme Henrique</h3>
+        <p>I am Jayme, I am good at knowing about the past..</p>
+    </div>
+</section>
+

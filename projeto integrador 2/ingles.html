@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+
+<button id="dark-toggle" style="position: fixed; right: 20px; bottom: 20px; padding: 10px;">
+    Modo Escuro
+</button>
+
+<script>
+document.getElementById("dark-toggle").addEventListener("click", function () {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        this.textContent = "clear mode";
+    } else {
+        this.textContent = "dark mode";
+    }
+});
+</script>
+
+
+<body>
+    <nav>
+        <div>
+            <h1>Science and Technology</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="nos.html">About us</a></li>
+                <li><a href="contato.html">Contact</a></li>
+                <li><a href="index.html">Translate</a></li>
+
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero">
+            <h1>Explore the future of innovation</h1>
+            <h2>
+                An educational platform dedicated to discoveries in science, technology, and innovation. Discover the trends that are transforming the world.
+            </h2>
+
+            <button><a href="https://coletivo.tech/category/innovationbydell/?gad_source=5&gad_campaignid=23242747860&gclid=EAIaIQobChMI-OXbvZD5kAMVTFpIAB14FBOXEAAYAiAAEgK9L_D_BwE">explore news</a></button>
+        </section>
+
+        <section id="noticias">
+                <h1>Latest news</h1>
+                <h2>
+                    Stay updated with the latest developments in
+                    science and technology
+                </h2>
+
+                <div id="container">
+                    <div class="card">
+                        <div id="card_data">
+                            <span>28 nov. 2025</span>
+                        </div>
+
+                        <h1>AI accelerates the transition to clean energy</h1>
+
+                        <span>
+                           Researchers from the MIT Energy Initiative show how AI can help operate electrical grids efficiently, plan renewable infrastructure, and reduce emissions — despite rising energy consumption from data centers.
+                        </span>
+
+                        <button><a href="https://coletivo.tech/totalenergies-microsoft-ia-generativa-copilot/">Read More...</a></button>
+                    </div>
+                    <div class="card">
+                        <div id="card_data">
+                            <span>28 nov. 2025</span>
+                        </div>
+
+                        <h1>Data center energy demand threatens global power grids</h1>
+
+                        <span>
+                          With the expansion of AI and data centers, global electricity consumption could double by 2030, requiring more robust grids and increased investment in energy.
+                        </span>
+
+                        <button><a href="https://coletivo.tech/industria-alimentos-bebidas-adocao-ia/">Read More...</a></button>
+                    </div>
+                    <div class="card">
+                        <div id="card_data">
+                            <span>27 nov. 2025</span>
+                        </div>
+
+                        <h1>Experts discuss the environmental impacts of AI</h1>
+
+                        <span>
+                            A recent report warns about the energy and water footprint of AI data centers, calling for greater transparency and responsibility in the sector.
+                        </span>
+
+                        <button><a href="https://coletivo.tech/data-center-ia-consumo-energetico/">Read More...</a></button>
+                    </div>
+                    <div class="card">
+                        <div id="card_data">
+                            <span>24 nov. 2025</span>
+                        </div>
+
+                        <h1>AI as an ally to energy sustainability</h1>
+
+                        <span>
+                            Research reveals that beyond consuming energy, AI can optimize the use of grids, transportation, and buildings — contributing to environmental goals.
+                        </span>
+
+                        <button><a href="https://news.mit.edu/2025/how-ai-can-help-achieve-clean-energy-future-1124?utm_source=chatgpt.com">Read More...</a></button>
+                    </div>
+                    <div class="card">
+                        <div id="card_data">
+                            <span>22 nov. 2025</span>
+                        </div>
+
+                        <h1>Growing concern over data center expansion in Latin America</h1>
+
+                        <span>
+                            A report shows that investments and incentives for data centers in the region continue despite warnings about excessive water and energy consumption.
+                        </span>
+
+                        <button><a href="https://apublica.org/2025/09/data-centers-se-escondem-por-tras-de-segredo-industrial-e-acordos-de-confidencialidade/?utm_source=chatgpt.com">Read More...</a></button>
+                    </div>
+                    <div class="card">
+                        <div id="card_data">
+                            <span>20 nov. 2025</span>
+                        </div>
+
+                        <h1>Debate on ethics, energy, and corporate AI intensifies</h1>
+
+                        <span>
+                           With the massive adoption of AI, experts call for regulation, energy efficiency, and clean energy use — highlighting social and environmental impacts.
+                        </span>
+
+                        <button><a href="https://www.deloitte.com/br/pt/about/press-room/tmt-predictions-2025.html?utm_source=chatgpt.com">Read More...</a></button>
+                    </div>  
+                </div>
+            </section>
+
+    </main>
+    
+    <footer>
+        
+    </footer>
+</body>
+</html>
